@@ -1,0 +1,20 @@
+# Email Automation System Dependencies
+# Core dependencies for the bulk email sender application
+
+# Document processing - for reading .docx email templates
+python-docx>=0.8.11
+
+# Note: The following are built-in Python modules and don't need installation:
+# - smtplib (email sending)
+# - tkinter (GUI interface) 
+# - json, csv (data processing)
+# - threading, time, random (utility)
+# - datetime, os, sys, re (system/utility)
+# - email.mime.text, email.mime.multipart (email formatting)
+
+# Optional: For creating standalone executables
+# pyinstaller>=5.0.0
+
+# Optional: For better development experience  
+# black>=22.0.0        # Code formatting
+# flake8>=4.0.0        # Code linting
